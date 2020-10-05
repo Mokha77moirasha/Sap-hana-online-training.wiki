@@ -1,0 +1,3 @@
+Understand what is SAP HANA, System Architecture and basic terminology of [sap hana online training](https://tscer.org/sap-hana-training/) Gain an understanding of scenarios in Non-application server ABAP Work with HANA Studio Modelers and various Modeling strategies Understand details of Interface and Client and Connectivity in SAP HANA Perform Auto Documentation and SAP BO Analysis Learn techniques of Storage, User Management, and Security Gain insights into the basics of Data Replication in SAP HANA, Security, Data Provisioning and ABAP Dataflow Configure and Monitor Dashboard for HANA Perform hands-on exercises and provide solutions to SAP HANA queries
+
+Contact us today! For More Information Visit Our Website: https://tscer.org/sap-hana-training/
